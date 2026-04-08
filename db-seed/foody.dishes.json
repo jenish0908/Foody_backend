@@ -1,0 +1,195 @@
+[{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984a7"
+  },
+  "name": "Margherita Pizza",
+  "description": "Classic pizza with tomato sauce, mozzarella, and fresh basil",
+  "price": 12.99,
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_600/54047975fc51fe38f0b695ce6b2bf2e0",
+  "category": "main-course",
+  "restaurant": {
+    "$oid": "68b425a775f8d0f05ee984a1"
+  },
+  "isVegetarian": true,
+  "isAvailable": true,
+  "preparationTime": 15,
+  "ingredients": [
+    "Tomato sauce",
+    "Mozzarella",
+    "Fresh basil",
+    "Olive oil"
+  ],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:45:19.965Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984a8"
+  },
+  "name": "Pepperoni Pizza",
+  "description": "Traditional pepperoni pizza with cheese",
+  "price": 15.99,
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_600/a5b6aa4ef00d9aec36295816fd8d5d00",
+  "category": "main-course",
+  "restaurant": {
+    "$oid": "68b425a775f8d0f05ee984a1"
+  },
+  "isVegetarian": false,
+  "isAvailable": true,
+  "preparationTime": 18,
+  "ingredients": [
+    "Tomato sauce",
+    "Mozzarella",
+    "Pepperoni"
+  ],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:46:14.660Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984ab"
+  },
+  "name": "Classic Cheeseburger",
+  "description": "Beef patty with cheese, lettuce, tomato, and onion",
+  "price": 11.99,
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_600/FOOD_CATALOG/IMAGES/CMS/2024/6/21/2cf63c01-fef1-49b6-af70-d028bc79be7b_bfe88b73-33a9-489c-97f3-fb24631de1fc.png",
+  "category": "main-course",
+  "restaurant": {
+    "$oid": "68b425a775f8d0f05ee984a3"
+  },
+  "isVegetarian": true,
+  "isAvailable": true,
+  "preparationTime": 12,
+  "ingredients": [
+    "Beef patty",
+    "Cheese",
+    "Lettuce",
+    "Tomato",
+    "Onion",
+    "Bun"
+  ],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:50:59.960Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984ac"
+  },
+  "name": "Chicken Burger",
+  "description": "Grilled chicken breast with mayo and vegetables",
+  "price": 10.99,
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_600/FOOD_CATALOG/IMAGES/CMS/2025/4/23/1aa5e200-a6b4-4931-bbc4-29f044f99067_d779b76a-bb31-4c1d-ba4f-06ca028cda3f.jpeg",
+  "category": "main-course",
+  "restaurant": {
+    "$oid": "68b425a775f8d0f05ee984a3"
+  },
+  "isVegetarian": false,
+  "isAvailable": true,
+  "preparationTime": 14,
+  "ingredients": [
+    "Chicken breast",
+    "Mayo",
+    "Lettuce",
+    "Tomato",
+    "Bun"
+  ],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:50:22.360Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984ad"
+  },
+  "name": "French Fries",
+  "description": "Crispy golden french fries",
+  "price": 4.99,
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_600/FOOD_CATALOG/IMAGES/CMS/2025/2/24/b1d29c9b-7ba3-4ecb-a3e2-4455fdefe575_c5932d7e-260d-4bf0-b7d7-b50b88567b5f.jpg",
+  "category": "snack",
+  "restaurant": {
+    "$oid": "68b425a775f8d0f05ee984a3"
+  },
+  "isVegetarian": true,
+  "isAvailable": true,
+  "preparationTime": 8,
+  "ingredients": [
+    "Potatoes",
+    "Salt"
+  ],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:50:54.856Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69273361392b935cec62db2c"
+  },
+  "name": "Cheese Butter Masala",
+  "description": "Cheese Butter Masala",
+  "price": 200,
+  "image": "https://www.shutterstock.com/image-photo/paneer-butter-masala-cheese-cottage-260nw-1204906522.jpg",
+  "category": "main-course",
+  "restaurant": {
+    "$oid": "69273298392b935cec62db23"
+  },
+  "isVegetarian": true,
+  "isAvailable": true,
+  "preparationTime": 20,
+  "ingredients": [
+    "Cheese",
+    "Paneer",
+    "Tomato",
+    "Onion"
+  ],
+  "createdAt": {
+    "$date": "2025-11-26T17:05:37.339Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-28T19:13:01.890Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a60a1d0d0475b091bbef6"
+  },
+  "name": "Aloo Patty Sandwich",
+  "description": "Aloo patty seasoned with special herbs and spices, paired with your choice of nutritious veggies, on a freshly baked bread. Allergens - contains wheat, rye, barley, oats, milk. Values include multigrain bread, lettuce, tomatoes, onions, green peppers and cucumbers.",
+  "price": 250,
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_300,h_300,c_fit/FOOD_CATALOG/IMAGES/CMS/2025/7/21/b6f40823-f979-4642-8c4c-ac8f1f542faa_0a6be469-4dde-4ebe-856a-f8fee87ed209.jpg",
+  "category": "Sandwich",
+  "restaurant": {
+    "$oid": "697a6051d0d0475b091bbee3"
+  },
+  "isAvailable": true,
+  "createdAt": {
+    "$date": "2026-01-28T19:16:49.709Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-28T19:16:49.709Z"
+  },
+  "__v": 0
+}]

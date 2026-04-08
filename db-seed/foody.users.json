@@ -1,0 +1,19 @@
+[{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee9849c"
+  },
+  "username": "admin",
+  "email": "admin@foody.com",
+  "password": "$2b$10$0axj6umuQNhmuGICt/1hieHxbmx3JljoSuugZ1zQo8uA09VvbQ9Xm",
+  "role": "admin",
+  "address": "",
+  "phone": "",
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.708Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:36:23.708Z"
+  },
+  "__v": 0
+}
+]

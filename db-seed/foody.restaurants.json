@@ -1,0 +1,114 @@
+[{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984a1"
+  },
+  "name": "Pizza Palace",
+  "description": "Authentic Italian pizzas made with fresh ingredients",
+  "address": "123 Main Street, Downtown",
+  "phone": "+1234567890",
+  "email": "info@pizzapalace.com",
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/RX_THUMBNAIL/IMAGES/VENDOR/2025/6/9/611f45a5-52b7-4ad0-84d7-f605643f46ea_10892.JPG",
+  "cuisine": "Italian",
+  "rating": 4.5,
+  "isActive": true,
+  "openTime": "10:00",
+  "closeTime": "22:00",
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.821Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:38:58.763Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984a3"
+  },
+  "name": "Burger Hub",
+  "description": "Gourmet burgers and crispy fries",
+  "address": "456 Food Avenue, Central District",
+  "phone": "+1234567891",
+  "email": "contact@burgerhub.com",
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/RX_THUMBNAIL/IMAGES/VENDOR/2025/6/18/213f6e83-e923-4c30-bd12-ebf12aa61ad3_81814.jpg",
+  "cuisine": "American",
+  "rating": 4.2,
+  "isActive": true,
+  "openTime": "11:00",
+  "closeTime": "23:00",
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.822Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:40:48.414Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b4342254d94521ef14bc1a"
+  },
+  "name": "Dragon Wok",
+  "description": "Authentic Chinese cuisine serving dim sums, noodles, fried rice, soups, and chef’s specials. Known for quick service and great taste.",
+  "address": "Shop No. 12, Food Street, MG Road, Pune, Maharashtra - 411001",
+  "phone": "9876543210",
+  "email": "dragonwok@gmail.com",
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_366/tegusbmzkdvan5ynzp2s",
+  "cuisine": "Chinese",
+  "rating": 0,
+  "isActive": true,
+  "openTime": "11:00",
+  "closeTime": "11:00",
+  "createdAt": {
+    "$date": "2025-08-31T11:38:10.888Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T11:38:10.888Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69273298392b935cec62db23"
+  },
+  "name": "Eat Punjab 2",
+  "description": "Best Punjabi restaurant ever...",
+  "address": "P-8, Marutinagar, Railway station road, Sihor, Bhavnagar",
+  "phone": "1234567890",
+  "email": "priyankvaghela295@gmail.com",
+  "image": "https://b.zmtcdn.com/data/pictures/4/110484/23f3e49036ee27dfeeeb5477af6f98c9.png?fit=around|960:500&crop=960:500;*,*",
+  "cuisine": "Punjabi",
+  "rating": 0,
+  "isActive": true,
+  "openTime": "07:00",
+  "closeTime": "10:00",
+  "createdAt": {
+    "$date": "2025-11-26T17:02:16.561Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-28T18:41:20.192Z"
+  },
+  "__v": 0,
+  "deliveryTime": 30
+},
+{
+  "_id": {
+    "$oid": "697a6051d0d0475b091bbee3"
+  },
+  "name": "Subway",
+  "description": "Subway",
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/RX_THUMBNAIL/IMAGES/VENDOR/2025/6/12/12ca503a-4a89-48d2-a322-90653091f96b_46576.jpg",
+  "cuisine": "Fast food",
+  "address": "Ahemdabad",
+  "phone": "+911234567890",
+  "rating": 5,
+  "deliveryTime": 30,
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-01-28T19:15:29.938Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-28T19:15:29.938Z"
+  },
+  "__v": 0
+}]
